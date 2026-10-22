@@ -48,6 +48,7 @@ Our goal is independent Python use without an R runtime where a faithful impleme
 **Proposed projects:** [sva](https://github.com/PyRverse/incubator/tree/main/proposals/sva), [DEXSeq](https://github.com/PyRverse/incubator/tree/main/proposals/dexseq), [csaw](https://github.com/PyRverse/incubator/tree/main/proposals/csaw), and [satuRn](https://github.com/PyRverse/incubator/tree/main/proposals/saturn). These are research proposals, not implementation commitments. Each includes an audit of existing Python alternatives.
 
 **Active method implementations:** none announced at launch.
+
 **Validated and released scientific packages:** none yet. Infrastructure tests do not establish parity for any proposed method.
 
 ### Contribute
