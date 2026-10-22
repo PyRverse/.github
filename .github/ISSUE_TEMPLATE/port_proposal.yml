@@ -1,0 +1,37 @@
+name: Port proposal
+description: Propose a method for evaluation; prefer opening this in PyRverse/incubator.
+title: "[Proposal]: "
+body:
+  - type: markdown
+    attributes:
+      value: "Please use PyRverse/incubator for new proposals. A proposal is not an implementation commitment."
+  - type: input
+    id: upstream
+    attributes:
+      label: Upstream package, version, and source URL
+    validations:
+      required: true
+  - type: textarea
+    id: need
+    attributes:
+      label: Scientific use case and proposed scope
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Existing Python alternatives and gap evidence
+    validations:
+      required: true
+  - type: textarea
+    id: provenance
+    attributes:
+      label: Authors, citations, licenses, and provenance
+    validations:
+      required: true
+  - type: textarea
+    id: validation
+    attributes:
+      label: Validation data, numerical challenges, effort, and next steps
+    validations:
+      required: true

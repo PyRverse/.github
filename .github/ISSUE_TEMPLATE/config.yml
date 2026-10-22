@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Community questions
+    url: https://github.com/PyRverse/incubator/discussions
+    about: Ask usage or method-selection questions in discussions.
+  - name: Security reporting
+    url: https://github.com/PyRverse/.github/blob/main/SECURITY.md
+    about: Find a private reporting route; do not post exploit details publicly.
