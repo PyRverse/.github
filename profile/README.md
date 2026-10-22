@@ -38,18 +38,20 @@ Our goal is independent Python use without an R runtime where a faithful impleme
 
 ### Projects
 
+Four **0.1.0a1 research alpha implementations** are available, with genuine R-generated synthetic reference checks. Their evidence covers only the stated subsets and does not establish general equivalence or production readiness.
+
 | Stage | Repository | What is available |
 | :--- | :--- | :--- |
+| Research alpha | [surva](https://github.com/PyRverse/surva) | Iterative reweighted and supervised SVA, svaseq, and Buja–Eyuboglu dimension estimation; no ComBat |
+| Research alpha | [exonara](https://github.com/PyRverse/exonara) | Two-condition DEXSeq inference from prepared exon counts, with `fitType="mean"` |
+| Research alpha | [csawpy](https://github.com/PyRverse/csawpy) | Window counts, normalization, legacy nonrobust QL tests without an abundance trend, and region aggregation |
+| Research alpha | [saturna](https://github.com/PyRverse/saturna) | Independent bulk DTU fitting, moderation, and empirical-null correction |
 | Infrastructure | [incubator](https://github.com/PyRverse/incubator) | Method research, proposal process, and feasibility plans |
 | Infrastructure | [parity-benchmarks](https://github.com/PyRverse/parity-benchmarks) | Working array/table comparisons, R/Python example, JSON and Markdown reports |
 | Infrastructure | [python-port-template](https://github.com/PyRverse/python-port-template) | Tested packaging, CI, documentation, and reference-comparison scaffold |
 | Community | [.github](https://github.com/PyRverse/.github) | Identity assets, contribution standards, and governance |
 
-**Proposed projects:** [sva](https://github.com/PyRverse/incubator/tree/main/proposals/sva), [DEXSeq](https://github.com/PyRverse/incubator/tree/main/proposals/dexseq), [csaw](https://github.com/PyRverse/incubator/tree/main/proposals/csaw), and [satuRn](https://github.com/PyRverse/incubator/tree/main/proposals/saturn). These are research proposals, not implementation commitments. Each includes an audit of existing Python alternatives.
-
-**Active method implementations:** none announced at launch.
-
-**Validated and released scientific packages:** none yet. Infrastructure tests do not establish parity for any proposed method.
+The [sva](https://github.com/PyRverse/incubator/tree/main/proposals/sva), [DEXSeq](https://github.com/PyRverse/incubator/tree/main/proposals/dexseq), [csaw](https://github.com/PyRverse/incubator/tree/main/proposals/csaw), and [satuRn](https://github.com/PyRverse/incubator/tree/main/proposals/saturn) proposal records retain method background and audits of existing Python alternatives. Each implementation documents its support boundaries, provenance, numerical tolerances, and remaining validation work. None is presented as a complete upstream replacement or a production release.
 
 ### Contribute
 
