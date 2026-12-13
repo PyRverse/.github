@@ -26,6 +26,12 @@ See [parity-benchmarks](https://github.com/PyRverse/parity-benchmarks) for a wor
 
 ## Development and review
 
+Start with the [package roadmap](https://github.com/PyRverse/incubator/issues/3). Comment on an open issue to coordinate before coding. If the work is new, open an issue describing the expected behavior and how to verify it. Follow SECURITY.md for private reports.
+
+Fork the repository and work on a topic branch. Submit one focused pull request per issue against the relevant repository’s default branch. Put `Closes #123` in its description with the actual issue number. Use `Refs #123` for partial progress. Explain how each acceptance criterion was checked and identify remaining limitations.
+
+Request review from Yaoxiang Li when ready. If you cannot select a reviewer, ask in a PR comment. Address feedback, rerun checks and request another review after revisions. Wait for maintainer approval and merge. Leave the issue open so GitHub can close it when the linked PR merges.
+
 Follow each repository's development instructions. Use isolated environments, Python 3.11+ initially unless compatibility requirements justify another target, type hints, pytest, and Ruff. Add tests that exercise behavior and failure modes; avoid tests that simply repeat the implementation. Keep continuous integration light, reproducible, and free of secrets or private inputs. Changes to validation logic need failure-case tests as well as passing cases.
 
 Open a focused pull request explaining the problem, approach, upstream provenance, validation performed, and limitations. Scientific behavior changes need appropriate domain review; maintainers should seek independent review when practical. Do not present unreviewed results as established parity. Reviewers assess correctness, licensing, API clarity, maintainability, and reproducibility. Record significant technical decisions publicly, including unresolved disagreements.
