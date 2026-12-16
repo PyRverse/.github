@@ -2,7 +2,7 @@
 
 Closes #NUMBER
 
-Replace NUMBER with the issue number in this repository. Use one focused PR per issue. For work in progress, use a draft and explain what remains.
+Replace NUMBER with the issue number in this repository. Use `Closes` only when every acceptance criterion is met. For partial progress, write `Refs #NUMBER` instead and explain what remains. Use one focused PR per issue and a draft for early feedback.
 
 ## Problem and resulting behavior
 
