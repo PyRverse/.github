@@ -38,16 +38,16 @@ Our goal is independent Python use without an R runtime where a faithful impleme
 
 ### Projects
 
-**[Development roadmap and open tasks](https://github.com/PyRverse/incubator/issues/3)** · Choose a package issue, comment before starting, and submit a focused pull request for maintainer review.
+**[Release candidates and evidence](https://github.com/PyRverse/incubator#research-release-candidates)** · See each package's release record and known limitations, then pick an [open issue](https://github.com/PyRverse/incubator/issues) and submit a focused pull request for maintainer review.
 
-Four **0.1.0a1 research alpha implementations** are available, with genuine R-generated synthetic reference checks. Their evidence covers only the stated subsets and does not establish general equivalence or production readiness.
+Four **0.1.0rc1 research release candidates** completed their first validation milestone. They are checked against pinned R/Bioconductor references on synthetic designs and one public real dataset each, and failed criteria are kept visible as documented known limitations. They are not published to PyPI. Their evidence covers only the stated subsets and does not establish general equivalence or production readiness.
 
 | Stage | Repository | What is available |
 | :--- | :--- | :--- |
-| Research alpha | [surva](https://github.com/PyRverse/surva) | Iterative reweighted and supervised SVA, svaseq, and Buja–Eyuboglu dimension estimation; no ComBat |
-| Research alpha | [exonara](https://github.com/PyRverse/exonara) | Two-condition DEXSeq inference from prepared exon counts, with `fitType="mean"` |
-| Research alpha | [csawpy](https://github.com/PyRverse/csawpy) | Window counts, normalization, legacy nonrobust QL tests without an abundance trend, and region aggregation |
-| Research alpha | [saturna](https://github.com/PyRverse/saturna) | Independent bulk DTU fitting, moderation, and empirical-null correction |
+| Release candidate | [surva](https://github.com/PyRverse/surva) | Iterative reweighted and supervised SVA, svaseq, and Buja–Eyuboglu dimension estimation; no ComBat |
+| Release candidate | [exonara](https://github.com/PyRverse/exonara) | Two-condition DEXSeq inference from prepared exon counts, with `fitType="mean"` |
+| Release candidate | [csawpy](https://github.com/PyRverse/csawpy) | Window counts, normalization, legacy nonrobust QL tests without an abundance trend, and region aggregation |
+| Release candidate | [saturna](https://github.com/PyRverse/saturna) | Independent bulk DTU fitting, moderation, and empirical-null correction |
 | Infrastructure | [incubator](https://github.com/PyRverse/incubator) | Method research, proposal process, and feasibility plans |
 | Infrastructure | [parity-benchmarks](https://github.com/PyRverse/parity-benchmarks) | Working array/table comparisons, R/Python example, JSON and Markdown reports |
 | Infrastructure | [python-port-template](https://github.com/PyRverse/python-port-template) | Tested packaging, CI, documentation, and reference-comparison scaffold |
