@@ -38,6 +38,8 @@ Our goal is independent Python use without an R runtime where a faithful impleme
 
 ### Projects
 
+**[Development roadmap and open tasks](https://github.com/PyRverse/incubator/issues/3)** · Choose a package issue, comment before starting, and submit a focused pull request for maintainer review.
+
 Four **0.1.0a1 research alpha implementations** are available, with genuine R-generated synthetic reference checks. Their evidence covers only the stated subsets and does not establish general equivalence or production readiness.
 
 | Stage | Repository | What is available |
