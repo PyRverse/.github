@@ -40,7 +40,13 @@ Our goal is independent Python use without an R runtime where a faithful impleme
 
 **[Release candidates and evidence](https://github.com/PyRverse/incubator#research-release-candidates)** · See each package's release record and known limitations, then pick an [open issue](https://github.com/PyRverse/incubator/issues) and submit a focused pull request for maintainer review.
 
-Four **0.1.0rc1 research release candidates** completed their first validation milestone. They are checked against pinned R/Bioconductor references on synthetic designs and one public real dataset each, and failed criteria are kept visible as documented known limitations. They are not published to PyPI. Their evidence covers only the stated subsets and does not establish general equivalence or production readiness.
+Four **0.1.0rc2 research release candidates** are available. They are checked against pinned R/Bioconductor references on synthetic designs and one public real dataset each, and failed criteria are kept visible as documented known limitations. Surva, Exonara and csawpy are on PyPI. Saturna is tagged, and its PyPI upload is pending. Their evidence covers only the stated subsets and does not establish general equivalence or production readiness.
+
+```sh
+python -m pip install surva==0.1.0rc2
+python -m pip install exonara==0.1.0rc2
+python -m pip install csawpy==0.1.0rc2
+```
 
 | Stage | Repository | What is available |
 | :--- | :--- | :--- |
@@ -49,7 +55,7 @@ Four **0.1.0rc1 research release candidates** completed their first validation m
 | Release candidate | [csawpy](https://github.com/PyRverse/csawpy) | Window counts, normalization, legacy nonrobust QL tests without an abundance trend, and region aggregation |
 | Release candidate | [saturna](https://github.com/PyRverse/saturna) | Independent bulk DTU fitting, moderation, and empirical-null correction |
 | Infrastructure | [incubator](https://github.com/PyRverse/incubator) | Method research, proposal process, and feasibility plans |
-| Infrastructure | [parity-benchmarks](https://github.com/PyRverse/parity-benchmarks) | Working array/table comparisons, R/Python example, JSON and Markdown reports |
+| Infrastructure | [parity-benchmarks](https://github.com/PyRverse/parity-benchmarks) | Working array/table comparisons, R/Python example, JSON and Markdown reports; on PyPI as [pyrverse-parity](https://pypi.org/project/pyrverse-parity/0.1.0rc1/) |
 | Infrastructure | [python-port-template](https://github.com/PyRverse/python-port-template) | Tested packaging, CI, documentation, and reference-comparison scaffold |
 | Community | [.github](https://github.com/PyRverse/.github) | Identity assets, contribution standards, and governance |
 
