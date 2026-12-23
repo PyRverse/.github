@@ -40,12 +40,13 @@ Our goal is independent Python use without an R runtime where a faithful impleme
 
 **[Release candidates and evidence](https://github.com/PyRverse/incubator#research-release-candidates)** · See each package's release record and known limitations, then pick an [open issue](https://github.com/PyRverse/incubator/issues) and submit a focused pull request for maintainer review.
 
-Four **0.1.0rc2 research release candidates** are available. They are checked against pinned R/Bioconductor references on synthetic designs and one public real dataset each, and failed criteria are kept visible as documented known limitations. Surva, Exonara and csawpy are on PyPI. Saturna is tagged, and its PyPI upload is pending. Their evidence covers only the stated subsets and does not establish general equivalence or production readiness.
+Four **0.1.0rc2 research release candidates** are available. They are checked against pinned R/Bioconductor references on synthetic designs and one public real dataset each, and failed criteria are kept visible as documented known limitations. All four are on PyPI. Their evidence covers only the stated subsets and does not establish general equivalence or production readiness.
 
 ```sh
 python -m pip install surva==0.1.0rc2
 python -m pip install exonara==0.1.0rc2
 python -m pip install csawpy==0.1.0rc2
+python -m pip install saturna==0.1.0rc2
 ```
 
 | Stage | Repository | What is available |
