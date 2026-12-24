@@ -40,21 +40,23 @@ Our goal is independent Python use without an R runtime where a faithful impleme
 
 **[Release candidates and evidence](https://github.com/PyRverse/incubator#research-release-candidates)** · See each package's release record and known limitations, then pick an [open issue](https://github.com/PyRverse/incubator/issues) and submit a focused pull request for maintainer review.
 
-Four **0.1.0rc2 research release candidates** are available. They are checked against pinned R/Bioconductor references on synthetic designs and one public real dataset each, and failed criteria are kept visible as documented known limitations. All four are on PyPI. Their evidence covers only the stated subsets and does not establish general equivalence or production readiness.
+Four **0.2.0rc1 release candidates** are on PyPI. Each covers the main workflow of its R package and is compared with R on synthetic and public real data. Comparisons that failed are listed in the release records. No independent statistician has reviewed them, so they are not yet meant as full replacements.
+
+**Small studies can give false calls, in R as well.** In random splits of normal skin samples, where every call is false, exonara had a false exon call in 83% of the splits with 3 samples per group and 57% with 5, using 1,000 genes. DEXSeq made the same calls in 39 of the 40 splits it was run on. Each package's README has its own numbers. Agreement with R does not show that a result is right.
 
 ```sh
-python -m pip install surva==0.1.0rc2
-python -m pip install exonara==0.1.0rc2
-python -m pip install csawpy==0.1.0rc2
-python -m pip install saturna==0.1.0rc2
+python -m pip install surva==0.2.0rc1
+python -m pip install exonara==0.2.0rc1
+python -m pip install csawpy==0.2.0rc1
+python -m pip install saturna==0.2.0rc1
 ```
 
 | Stage | Repository | What is available |
 | :--- | :--- | :--- |
-| Release candidate | [surva](https://github.com/PyRverse/surva) | Iterative reweighted and supervised SVA, svaseq, and Buja–Eyuboglu dimension estimation; no ComBat |
-| Release candidate | [exonara](https://github.com/PyRverse/exonara) | Two-condition DEXSeq inference from prepared exon counts, with `fitType="mean"` |
-| Release candidate | [csawpy](https://github.com/PyRverse/csawpy) | Window counts, normalization, legacy nonrobust QL tests without an abundance trend, and region aggregation |
-| Release candidate | [saturna](https://github.com/PyRverse/saturna) | Independent bulk DTU fitting, moderation, and empirical-null correction |
+| Release candidate | [surva](https://github.com/PyRverse/surva) | Surrogate variables (SVA, svaseq, frozen SVA) and known batches (ComBat, ComBat-seq) |
+| Release candidate | [exonara](https://github.com/PyRverse/exonara) | Differential exon usage with DEXSeq's defaults: counting bins, count file readers, covariates, fold changes and the gene figure |
+| Release candidate | [csawpy](https://github.com/PyRverse/csawpy) | Differential binding from BAM files: windows, background filter, normalization, edgeR's quasi-likelihood test and regions |
+| Release candidate | [saturna](https://github.com/PyRverse/saturna) | Differential transcript usage for independent bulk samples: formulas, contrasts, filter, two-stage tests and plots |
 | Infrastructure | [incubator](https://github.com/PyRverse/incubator) | Method research, proposal process, and feasibility plans |
 | Infrastructure | [parity-benchmarks](https://github.com/PyRverse/parity-benchmarks) | Working array/table comparisons, R/Python example, JSON and Markdown reports; on PyPI as [pyrverse-parity](https://pypi.org/project/pyrverse-parity/0.1.0rc1/) |
 | Infrastructure | [python-port-template](https://github.com/PyRverse/python-port-template) | Tested packaging, CI, documentation, and reference-comparison scaffold |
